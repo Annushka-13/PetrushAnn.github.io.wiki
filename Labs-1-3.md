@@ -10,7 +10,7 @@
 ### Диаграмма классов
 ![none](https://github.com/Annushka-13/PetrushAnn.github.io/blob/main/Lab1/class.png)
 ### Диаграмма прецедентов
-![none]()
+![none](https://github.com/Annushka-13/PetrushAnn.github.io/blob/main/Lab1/usecase.png)
 ***
 ## Лабораторная №2
 
