@@ -2,7 +2,7 @@
 
 ### Предложение
 Создать шаблон документа.<br>
-![none](https://github.com/Annushka-13/PetrushAnn.github.io/Lab1/model.png)
+![none](https://github.com/Annushka-13/PetrushAnn.github.io/blob/main/Lab1/model.png)
 ### Предложение после
 Сотрудник кафедры ИС, исходя из требований к оформлению, должен из образца создать шаблон документа с помощью текстового редактора Microsoft Word.
 ### Диаграмма классов
