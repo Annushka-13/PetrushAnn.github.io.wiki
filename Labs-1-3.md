@@ -12,7 +12,7 @@
 ### Диаграмма прецедентов
 ![none](https://github.com/Annushka-13/PetrushAnn.github.io/blob/main/Lab1/usecase.png)
 ***
-## Лабораторная №2
+## [Лабораторная №2](https://github.com/Annushka-13/PetrushAnn.github.io/wiki/Labs-1-3/_edit#Лабораторная-2)
 
 ***
 ## Лабораторная №3
